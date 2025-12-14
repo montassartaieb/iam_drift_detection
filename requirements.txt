@@ -1,0 +1,9 @@
+boto3
+localstack
+awscli-local
+scikit-learn
+pandas
+numpy
+streamlit
+plotly
+matplotlib
